@@ -1,0 +1,6 @@
+{
+  "name": "Photography Portfolio",
+  "description": "A minimalist, high-end photography portfolio showcasing high-resolution images with structured metadata, category filtering, and an immersive lightbox viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
